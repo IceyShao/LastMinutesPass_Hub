@@ -21,7 +21,7 @@ Create Relationship and Partnership with Universities in the world.
 
 Further Introduction of Internships through Coordination between University and Industry
 
-If you're interested in materials science and nanoscale/micro sciences, this program is fantastic! Senpais in this program have opportunities to present in conferences, publish papers, and think this program is fun! This program also has many parties and dinners and in the past had a Christmas party consisting of members and faculty.
+If you are passionate about materials science and micro- and nanoscale research, this program is an excellent choice! Beyond its academic strengths, it offers valuable opportunities to present research at conferences, publish academic papers, and learn from the experiences of senpais. The programme also has a vibrant and welcoming community, with regular social gatherings and dinners that bring students and faculty together. In previous years, members even organised a Christmas party, making it a wonderful environment to grow both academically and socially!
 
 This program is competitive and for April or October batch the website said only 4 can be accepted. In October 2026 admissions exam, for both April and October 2027 class only 6 people are admitted. 
 
